@@ -4,6 +4,24 @@
   "description": "A trust ledger for a professional community: connections, path finding and trust that moves only on an independent, inspectable receipt.",
   "private": true,
   "license": "MIT",
+  "author": "Thanh Dao Pty Ltd",
+  "homepage": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Social-OS#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANH-DAO-PTY-LTD/BIXSO-Social-OS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Social-OS/issues"
+  },
+  "keywords": [
+    "bixso",
+    "bixso-os",
+    "local-first",
+    "open-source",
+    "trust",
+    "reputation",
+    "community"
+  ],
   "type": "module",
   "main": "src/network.js",
   "bin": {
