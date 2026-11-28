@@ -1,5 +1,7 @@
 # BIXSO Social OS
 
+![BIXSO Social OS: real demo output of BIXSO Social OS with fictional data](docs/media/bixso-social-os.png)
+
 Connections, warm introductions and a trust ledger for a professional community, where trust goes up only when someone independent can show why. It is for member networks, associations and expert circles that want reputation you can inspect.
 
 - **Connections need an answer.** A request stays pending until the person asked accepts or declines it. Nobody connects to themselves, and duplicates are refused.
