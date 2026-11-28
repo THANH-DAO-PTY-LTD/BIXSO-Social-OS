@@ -12,6 +12,11 @@ Connections, warm introductions and a trust ledger for a professional community,
 
 The software is provided under the MIT license. Nothing in that license or in this repository excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law, or any other law, that cannot lawfully be excluded.
 
+## Who it's for
+
+- **Builders:** developers of community, membership or marketplace platforms can use the receipt-based trust ledger and introduction paths.
+- **Community managers:** tell us what should earn trust in your community.
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
