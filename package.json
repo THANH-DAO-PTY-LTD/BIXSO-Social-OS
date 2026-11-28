@@ -1,6 +1,6 @@
 {
   "name": "bixso-social-os",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A trust ledger for a professional community: connections, path finding and trust that moves only on an independent, inspectable receipt.",
   "private": true,
   "license": "MIT",
