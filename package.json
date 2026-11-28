@@ -1,0 +1,19 @@
+{
+  "name": "bixso-social-os",
+  "version": "0.1.0",
+  "description": "A trust ledger for a professional community: connections, path finding and trust that moves only on an independent, inspectable receipt.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "src/network.js",
+  "bin": {
+    "socialos": "bin/socialos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/expert-circle.js"
+  }
+}

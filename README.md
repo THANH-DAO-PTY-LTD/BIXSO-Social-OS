@@ -1,0 +1,56 @@
+# BIXSO Social OS
+
+Connections, warm introductions and a trust ledger for a professional community, where trust goes up only when someone independent can show why. It is for member networks, associations and expert circles that want reputation you can inspect.
+
+- **Connections need an answer.** A request stays pending until the person asked accepts or declines it. Nobody connects to themselves, and duplicates are refused.
+- **Introduction paths.** The shortest chain of accepted connections between two members, for asking a mutual contact to introduce you.
+- **Receipts, not likes.** Trust moves up only on a receipt that names the scope, the evidence, the outcome and the event it is about. The issuer must be a verified expert or an admin, and must not be the member being vouched for. The same event never counts twice.
+- **A daily cap** limits how much trust a member can gain in one day, by tier.
+- **An append-only ledger.** Revoking a receipt or applying a penalty adds a new entry with a reason; nothing is edited or deleted. Each entry is chained by SHA-256, so an edited ledger no longer verifies, and every point can be explained.
+
+The software is provided under the MIT license. Nothing in that license or in this repository excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law, or any other law, that cannot lawfully be excluded.
+
+## Try it
+
+Use Node.js 22 or later. There are no dependencies to install.
+
+```sh
+npm test
+npm run demo
+```
+
+The demo builds a fictional circle of small-business owners and an accountant, including the steps the ledger refuses.
+
+Run your own network from the command line. Networks are saved in `.social-os/<id>.json` in the current folder.
+
+```sh
+node bin/socialos.js new tax --admin admin
+node bin/socialos.js join tax an
+node bin/socialos.js join tax bao
+node bin/socialos.js verify tax bao --evidence "Register checked" --as admin
+node bin/socialos.js receipt tax an --as bao --scope GST --evidence "Ledger export" --outcome "Lodged" --event q1
+node bin/socialos.js trust tax an
+node bin/socialos.js help
+```
+
+## Limits of this preview
+
+- One computer, one file per network, with no accounts, messaging or feed. `--as` is typed, not authenticated.
+- Expert verification records what an admin checked; this software does not check registers or identities itself.
+- Use fictional members. Do not put real names, contact details or professional records in this preview or in issues.
+
+## Use it as a library
+
+```js
+import { createNetwork, addMember, issueReceipt, trust } from './src/network.js'
+```
+
+Every function returns a new network and leaves the previous one unchanged.
+
+## Help shape it
+
+Open an [issue](https://github.com/THANH-DAO-PTY-LTD/BIXSO-Social-OS/issues) if a rule does not match how your community earns trust. See [CONTRIBUTING](CONTRIBUTING.md) and the [security policy](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) · Copyright (c) 2026 Thanh Dao Pty Ltd. See [docs/PROVENANCE.md](docs/PROVENANCE.md).
